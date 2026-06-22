@@ -1,0 +1,7 @@
+bin/
+obj/
+appsettings.json
+history.db
+leverage_*.txt
+*.user
+.vs/
